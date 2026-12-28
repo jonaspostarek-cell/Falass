@@ -11,7 +11,7 @@ jobs:
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: 8.0.x
-      - run: 7z e -y -r FalasJonas.7z '*.cs'
+      - run:  7z e -y -r FalasJonas.7z '*.cs'
       - run: dotnet build FalasJonas.csproj -c Release -o saida
       - uses: actions/upload-artifact@v4
         with:
